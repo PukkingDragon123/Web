@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#070B16" />
+<title>Hobbysmith SALAYA — กันพลา & ฟิกเกอร์ ศาลายา | Gundamsmith</title>
+<meta name="description" content="Hobbysmith SALAYA (Gundamsmith) — ร้านโมเดลกันพลาและแอ็คชันฟิกเกอร์ใจกลางศาลายา รีวิว 5.0 ดาว ช้อปหน้าร้าน รับสินค้าที่ร้าน และบริการจัดส่ง โทร 088 019 0186" />
+<meta name="keywords" content="กันพลา, Gunpla, Gundam, ฟิกเกอร์, action figure, ศาลายา, Salaya, โมเดล, Hobbysmith, Gundamsmith, model kit, นครปฐม" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Hobbysmith SALAYA — บ้านของกันพลาและฟิกเกอร์ในศาลายา" />
+<meta property="og:description" content="ร้านโมเดลกันพลาและแอ็คชันฟิกเกอร์ รีวิว 5.0 ดาว · ช้อปหน้าร้าน · รับที่ร้าน · จัดส่ง" />
+<meta property="og:image" content="assets/img/og-image.svg" />
+<meta property="og:url" content="https://hobby-smith.com" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+<link rel="canonical" href="https://hobby-smith.com" />
+
+<!-- Fonts: Chakra Petch (display, Thai+Latin techface), IBM Plex Sans Thai (body), Share Tech Mono (HUD data) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/styles.css" />
+
+<!-- Structured data: LocalBusiness -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ToyStore",
+  "name": "Hobbysmith SALAYA",
+  "alternateName": "Gundamsmith",
+  "description": "ร้านโมเดลกันพลา (Gunpla) และแอ็คชันฟิกเกอร์ในศาลายา",
+  "image": "https://hobby-smith.com/assets/img/og-image.svg",
+  "url": "https://hobby-smith.com",
+  "telephone": "+66880190186",
+  "priceRange": "฿฿",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "54, Hobbysmith, Salaya",
+    "addressLocality": "Phutthamonthon District",
+    "addressRegion": "Nakhon Pathom",
+    "postalCode": "73170",
+    "addressCountry": "TH"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "6"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "10:00",
+    "closes": "19:00"
+  }
+}
+</script>
+</head>
+<body>
+
+<!-- ============ INTRO FLOURISH ============ -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__mark">
+    <svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Gundamsmith">
+      <use href="assets/img/logo.svg#mark"></use>
+    </svg>
+  </div>
+  <div class="intro__bar"><span></span></div>
+  <p class="intro__txt mono">SYSTEM ONLINE · ระบบพร้อมใช้งาน</p>
+</div>
+
+<!-- ============ HUD CHROME (decorative corner brackets) ============ -->
+<div class="hud-frame" aria-hidden="true">
+  <span class="hud-corner tl"></span><span class="hud-corner tr"></span>
+  <span class="hud-corner bl"></span><span class="hud-corner br"></span>
+</div>
+<div class="reticle" id="reticle" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">ข้ามไปยังเนื้อหา / Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#hero" aria-label="Hobbysmith Salaya — Gundamsmith">
+      <svg class="brand__mark" viewBox="0 0 120 120" width="38" height="38" aria-hidden="true">
+        <use href="assets/img/logo.svg#mark"></use>
+      </svg>
+      <span class="brand__txt">
+        <strong>GUNDAM<span class="brand__accent">SMITH</span></strong>
+        <small class="mono">HOBBYSMITH · SALAYA</small>
+      </span>
+    </a>
+
+    <nav class="nav__links" aria-label="เมนูหลัก">
+      <a href="#about"   data-th="เกี่ยวกับ"  data-en="About">เกี่ยวกับ</a>
+      <a href="#shop"    data-th="สินค้า"     data-en="Shop">สินค้า</a>
+      <a href="#service" data-th="บริการ"     data-en="Services">บริการ</a>
+      <a href="#reviews" data-th="รีวิว"      data-en="Reviews">รีวิว</a>
+      <a href="#visit"   data-th="ที่ตั้ง"    data-en="Visit">ที่ตั้ง</a>
+    </nav>
+
+    <div class="nav__actions">
+      <div class="langtoggle" role="group" aria-label="เปลี่ยนภาษา / Language">
+        <button type="button" data-setlang="th" class="is-active" aria-pressed="true">ไทย</button>
+        <button type="button" data-setlang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn btn--cta" href="tel:+66880190186">
+        <span class="btn__dot" aria-hidden="true"></span>
+        <span data-th="โทร / สั่งซื้อ" data-en="Call / Order">โทร / สั่งซื้อ</span>
+      </a>
+      <button class="nav__burger" id="burger" aria-label="เปิดเมนู" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero" aria-label="หน้าหลัก Hobbysmith Salaya">
+  <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <!-- Static fallback for reduced-motion / no-JS -->
+  <img class="hero__fallback" src="assets/img/hero-fallback.svg" alt="ภาพฉากโมบิลสูทในโรงเก็บยาน บรรยากาศไซไฟ" />
+  <div class="hero__scrim" aria-hidden="true"></div>
+
+  <div class="wrap hero__inner">
+    <div class="hero__status" id="statusBadge">
+      <span class="dot" aria-hidden="true"></span>
+      <span class="hero__status-txt" data-th="เปิดอยู่ · ปิด 19:00" data-en="Open now · Closes 19:00">เปิดอยู่ · ปิด 19:00</span>
+    </div>
+
+    <p class="hero__eyebrow mono">N13.79 · E100.32 · SECTOR R833+8F</p>
+
+    <h1 class="hero__title">
+      <span class="hero__title-1">HOBBYSMITH</span>
+      <span class="hero__title-2">SALAYA <i class="vfin" aria-hidden="true"></i></span>
+    </h1>
+
+    <p class="hero__tag" data-th="บ้านของกันพลาและฟิกเกอร์ในศาลายา" data-en="ศาลายา's home for Gunpla &amp; figures">
+      บ้านของกันพลาและฟิกเกอร์ในศาลายา
+    </p>
+
+    <div class="hero__cta">
+      <a class="btn btn--cta" href="#visit">
+        <span data-th="ช้อปที่หน้าร้าน" data-en="Shop In-Store">ช้อปที่หน้าร้าน</span>
+      </a>
+      <a class="btn btn--ghost" href="tel:+66880190186">
+        <span data-th="สั่งเดลิเวอรี" data-en="Order Delivery">สั่งเดลิเวอรี</span>
+        <span class="btn__arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <div class="hero__rating" aria-label="คะแนนรีวิว 5.0 จาก 6 รีวิว">
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <strong>5.0</strong>
+      <span class="mono" data-th="(6 รีวิว)" data-en="(6 reviews)">(6 รีวิว)</span>
+    </div>
+  </div>
+
+  <a class="hero__scroll" href="#about" aria-label="เลื่อนลง">
+    <span class="mono" data-th="เลื่อนลง" data-en="Scroll">เลื่อนลง</span>
+    <span class="hero__scroll-line" aria-hidden="true"></span>
+  </a>
+</section>
+
+<!-- marquee data strip -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>HG · HIGH GRADE</span><span class="sep">◢</span>
+    <span>RG · REAL GRADE</span><span class="sep">◢</span>
+    <span>MG · MASTER GRADE</span><span class="sep">◢</span>
+    <span>PG · PERFECT GRADE</span><span class="sep">◢</span>
+    <span>IN-STORE · PICKUP · DELIVERY</span><span class="sep">◢</span>
+    <span>★ 5.0 RATING</span><span class="sep">◢</span>
+    <span>HG · HIGH GRADE</span><span class="sep">◢</span>
+    <span>RG · REAL GRADE</span><span class="sep">◢</span>
+    <span>MG · MASTER GRADE</span><span class="sep">◢</span>
+    <span>PG · PERFECT GRADE</span><span class="sep">◢</span>
+    <span>IN-STORE · PICKUP · DELIVERY</span><span class="sep">◢</span>
+    <span>★ 5.0 RATING</span><span class="sep">◢</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="wrap about__grid">
+    <div class="about__copy reveal">
+      <p class="eyebrow mono"><span class="eyebrow__tick"></span>01 / <span data-th="เกี่ยวกับร้าน" data-en="About the shop">เกี่ยวกับร้าน</span></p>
+      <h2 class="h2" data-th="ร้านเล็ก ๆ ที่นักต่อกันพลาเรียกว่า “บ้าน”" data-en="The little shop Gunpla builders call “home”">
+        ร้านเล็ก ๆ ที่นักต่อกันพลาเรียกว่า “บ้าน”
+      </h2>
+      <p class="lead"
+         data-th="Hobbysmith SALAYA หรือที่หลายคนเรียกว่า “Gundamsmith” คือร้านโมเดลและของเล่นใจกลางศาลายา ที่อัดแน่นด้วยกันพลาทุกเกรด ฟิกเกอร์ เครื่องมือ และสี เจ้าของร้านใจดีพร้อมช่วยเลือกคิทแรกของคุณ และแนะนำเทคนิคการต่อแบบมือโปร"
+         data-en="Hobbysmith SALAYA — known to regulars as “Gundamsmith” — is a model & hobby shop in the heart of Salaya, packed with Gunpla of every grade, figures, tools and paint. The owner is happy to help you pick your first kit and share pro building tips.">
+        Hobbysmith SALAYA หรือที่หลายคนเรียกว่า “Gundamsmith” คือร้านโมเดลและของเล่นใจกลางศาลายา ที่อัดแน่นด้วยกันพลาทุกเกรด ฟิกเกอร์ เครื่องมือ และสี เจ้าของร้านใจดีพร้อมช่วยเลือกคิทแรกของคุณ และแนะนำเทคนิคการต่อแบบมือโปร
+      </p>
+      <ul class="about__points">
+        <li data-th="ของแท้ คัดเกรด ราคาเป็นมิตร" data-en="Authentic kits, fair prices">ของแท้ คัดเกรด ราคาเป็นมิตร</li>
+        <li data-th="แนะนำมือใหม่ตั้งแต่คิทแรก" data-en="Beginner-friendly guidance">แนะนำมือใหม่ตั้งแต่คิทแรก</li>
+        <li data-th="พูดได้ทั้งไทยและอังกฤษ" data-en="Thai & English spoken">พูดได้ทั้งไทยและอังกฤษ</li>
+      </ul>
+    </div>
+
+    <aside class="about__stats reveal" aria-label="ข้อมูลร้านโดยสรุป">
+      <div class="stat">
+        <span class="stat__num">5.0<i class="stat__star">★</i></span>
+        <span class="stat__label mono" data-th="จาก 6 รีวิว" data-en="from 6 reviews">จาก 6 รีวิว</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">4</span>
+        <span class="stat__label mono">HG · RG · MG · PG</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">3</span>
+        <span class="stat__label mono" data-th="ช่องทางบริการ" data-en="ways to shop">ช่องทางบริการ</span>
+      </div>
+      <div class="stat stat--wide">
+        <span class="stat__label mono" data-th="เปิดทุกวัน · ปิด 19:00" data-en="Open daily · Closes 19:00">เปิดทุกวัน · ปิด 19:00</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ PRODUCT CATEGORIES ============ -->
+<section class="section shop" id="shop">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow mono"><span class="eyebrow__tick"></span>02 / <span data-th="หมวดสินค้า" data-en="Categories">หมวดสินค้า</span></p>
+      <h2 class="h2" data-th="เลือกของที่ใช่ในไม่กี่คลิก" data-en="Find your next build">เลือกของที่ใช่ในไม่กี่คลิก</h2>
+    </header>
+
+    <div class="cards">
+      <article class="card tilt reveal" data-cat="gunpla">
+        <div class="card__art">
+          <img src="assets/img/cat-gunpla.svg" alt="โมเดลกันพลาบนรันเนอร์ พร้อมประกอบ" loading="lazy" />
+          <span class="card__glow" aria-hidden="true"></span>
+        </div>
+        <div class="card__body">
+          <span class="card__no mono">A-01</span>
+          <h3 class="card__title" data-th="โมเดลกันพลา" data-en="Gunpla Model Kits">โมเดลกันพลา</h3>
+          <p class="card__desc" data-th="ครบทุกเกรด HG / RG / MG / PG พร้อมคิทหายาก" data-en="Every grade — HG / RG / MG / PG, plus rare kits">ครบทุกเกรด HG / RG / MG / PG พร้อมคิทหายาก</p>
+          <a class="card__view" href="tel:+66880190186"><span data-th="ดูสินค้า" data-en="View">ดูสินค้า</span><i aria-hidden="true">↗</i></a>
+        </div>
+      </article>
+
+      <article class="card tilt reveal" data-cat="figures">
+        <div class="card__art">
+          <img src="assets/img/cat-figures.svg" alt="แอ็คชันฟิกเกอร์ในท่าไดนามิก" loading="lazy" />
+          <span class="card__glow" aria-hidden="true"></span>
+        </div>
+        <div class="card__body">
+          <span class="card__no mono">A-02</span>
+          <h3 class="card__title" data-th="แอ็คชันฟิกเกอร์" data-en="Action Figures">แอ็คชันฟิกเกอร์</h3>
+          <p class="card__desc" data-th="ฟิกเกอร์ขยับได้ ดีเทลแน่น คอลเลกชันที่ต้องมี" data-en="Articulated, highly detailed must-have figures">ฟิกเกอร์ขยับได้ ดีเทลแน่น คอลเลกชันที่ต้องมี</p>
+          <a class="card__view" href="tel:+66880190186"><span data-th="ดูสินค้า" data-en="View">ดูสินค้า</span><i aria-hidden="true">↗</i></a>
+        </div>
+      </article>
+
+      <article class="card tilt reveal" data-cat="tools">
+        <div class="card__art">
+          <img src="assets/img/cat-tools.svg" alt="คีมตัด สี และเครื่องมือสำหรับต่อโมเดล" loading="lazy" />
+          <span class="card__glow" aria-hidden="true"></span>
+        </div>
+        <div class="card__body">
+          <span class="card__no mono">A-03</span>
+          <h3 class="card__title" data-th="เครื่องมือ & สี" data-en="Tools &amp; Paint">เครื่องมือ &amp; สี</h3>
+          <p class="card__desc" data-th="คีมตัด ตะไบ สี Markers และอุปกรณ์เก็บงาน" data-en="Nippers, files, paints, markers & finishing gear">คีมตัด ตะไบ สี Markers และอุปกรณ์เก็บงาน</p>
+          <a class="card__view" href="tel:+66880190186"><span data-th="ดูสินค้า" data-en="View">ดูสินค้า</span><i aria-hidden="true">↗</i></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section service" id="service">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow mono"><span class="eyebrow__tick"></span>03 / <span data-th="บริการ" data-en="Services">บริการ</span></p>
+      <h2 class="h2" data-th="ช้อปแบบไหนก็ได้ ตามใจคุณ" data-en="Shop your way">ช้อปแบบไหนก็ได้ ตามใจคุณ</h2>
+    </header>
+
+    <div class="svc">
+      <div class="svc__card reveal">
+        <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18 L24 8 L40 18 V40 H8 Z"/><path d="M18 40 V28 H30 V40"/></svg>
+        <h3 data-th="ช้อปที่หน้าร้าน" data-en="In-store shopping">ช้อปที่หน้าร้าน</h3>
+        <p data-th="เดินเลือก หยิบจับ และปรึกษาเจ้าของร้านได้เต็มที่" data-en="Browse, handle the kits, and chat with the owner">เดินเลือก หยิบจับ และปรึกษาเจ้าของร้านได้เต็มที่</p>
+      </div>
+      <div class="svc__card reveal">
+        <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="14" width="28" height="22" rx="2"/><path d="M10 20 H38"/><path d="M20 30 H28"/></svg>
+        <h3 data-th="รับสินค้าที่ร้าน" data-en="In-store pickup">รับสินค้าที่ร้าน</h3>
+        <p data-th="จองออนไลน์ แล้วแวะรับได้เลย ไม่ต้องรอ" data-en="Reserve online, swing by and collect — no waiting">จองออนไลน์ แล้วแวะรับได้เลย ไม่ต้องรอ</p>
+      </div>
+      <div class="svc__card reveal">
+        <svg class="svc__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30 V18 H26 V30"/><path d="M26 22 H34 L42 28 V30 H26"/><circle cx="14" cy="34" r="4"/><circle cx="34" cy="34" r="4"/></svg>
+        <h3 data-th="บริการจัดส่ง" data-en="Delivery">บริการจัดส่ง</h3>
+        <p data-th="ส่งถึงบ้านทั่วประเทศ แพ็คอย่างดี ถึงมือปลอดภัย" data-en="Shipped nationwide, carefully packed, safely delivered">ส่งถึงบ้านทั่วประเทศ แพ็คอย่างดี ถึงมือปลอดภัย</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section reviews" id="reviews">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <p class="eyebrow mono"><span class="eyebrow__tick"></span>04 / <span data-th="เสียงจากลูกค้า" data-en="Reviews">เสียงจากลูกค้า</span></p>
+      <h2 class="h2">
+        <span class="reviews__big">5.0</span>
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span class="reviews__sub mono" data-th="จาก 6 รีวิวจริง" data-en="from 6 real reviews">จาก 6 รีวิวจริง</span>
+      </h2>
+    </header>
+
+    <div class="carousel" id="carousel">
+      <div class="carousel__viewport">
+        <ul class="carousel__track" id="carouselTrack">
+          <li class="quote reveal">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <blockquote data-th="“เจ้าของร้านใจดีมาก ลดราคาให้เยอะเลย คุยสนุก ได้ความรู้เรื่องการต่อกันพลาเพียบ”" data-en="“Super friendly owner, lots of discounts, fun to chat with — learned a ton about building Gunpla.”">“เจ้าของร้านใจดีมาก ลดราคาให้เยอะเลย คุยสนุก ได้ความรู้เรื่องการต่อกันพลาเพียบ”</blockquote>
+            <cite data-th="— ลูกค้าประจำ" data-en="— Regular customer">— ลูกค้าประจำ</cite>
+          </li>
+          <li class="quote reveal">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <blockquote data-th="“ร้านเล็ก ๆ ในย่านบ้านที่ดีมาก ของครบ ราคาน่ารัก เป็นกันเองสุด ๆ”" data-en="“Great little neighborhood shop — well stocked, lovely prices, very welcoming.”">“ร้านเล็ก ๆ ในย่านบ้านที่ดีมาก ของครบ ราคาน่ารัก เป็นกันเองสุด ๆ”</blockquote>
+            <cite data-th="— นักสะสมในศาลายา" data-en="— Collector in Salaya">— นักสะสมในศาลายา</cite>
+          </li>
+          <li class="quote reveal">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <blockquote data-th="“หากันพลาหายากได้ที่นี่ บริการจัดส่งไวมาก แพ็คดีไม่มีบุบ”" data-en="“Found rare kits here, super fast delivery and great packing — nothing damaged.”">“หากันพลาหายากได้ที่นี่ บริการจัดส่งไวมาก แพ็คดีไม่มีบุบ”</blockquote>
+            <cite data-th="— ลูกค้าออนไลน์" data-en="— Online customer">— ลูกค้าออนไลน์</cite>
+          </li>
+          <li class="quote reveal">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <blockquote data-th="“มีเครื่องมือกับสีให้เลือกเยอะ เหมาะกับมือใหม่หัดต่อมาก ๆ เจ้าของแนะนำดีสุด”" data-en="“Loads of tools and paint to choose from — perfect for beginners. Best advice from the owner.”">“มีเครื่องมือกับสีให้เลือกเยอะ เหมาะกับมือใหม่หัดต่อมาก ๆ เจ้าของแนะนำดีสุด”</blockquote>
+            <cite data-th="— มือใหม่หัดต่อ" data-en="— New builder">— มือใหม่หัดต่อ</cite>
+          </li>
+        </ul>
+      </div>
+      <div class="carousel__nav">
+        <button type="button" class="carousel__btn" id="prevBtn" aria-label="ก่อนหน้า">‹</button>
+        <div class="carousel__dots" id="carouselDots" role="tablist" aria-label="เลือกรีวิว"></div>
+        <button type="button" class="carousel__btn" id="nextBtn" aria-label="ถัดไป">›</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT / LOCATION ============ -->
+<section class="section visit" id="visit">
+  <div class="wrap visit__grid">
+    <div class="visit__info reveal">
+      <p class="eyebrow mono"><span class="eyebrow__tick"></span>05 / <span data-th="แวะมาหาเรา" data-en="Visit us">แวะมาหาเรา</span></p>
+      <h2 class="h2" data-th="มาเจอกันที่ศาลายา" data-en="Find us in Salaya">มาเจอกันที่ศาลายา</h2>
+
+      <ul class="visit__list">
+        <li>
+          <span class="visit__k mono" data-th="ที่อยู่" data-en="Address">ที่อยู่</span>
+          <span class="visit__v">54, Hobbysmith, Salaya, Phutthamonthon District, Nakhon Pathom 73170, Thailand</span>
+        </li>
+        <li>
+          <span class="visit__k mono" data-th="Plus code" data-en="Plus code">Plus code</span>
+          <span class="visit__v">R833+8F Salaya, Phutthamonthon, Nakhon Pathom</span>
+        </li>
+        <li>
+          <span class="visit__k mono" data-th="เวลาทำการ" data-en="Hours">เวลาทำการ</span>
+          <span class="visit__v">
+            <span class="visit__status" id="statusInline">
+              <span class="dot" aria-hidden="true"></span>
+              <span data-th="เปิดอยู่ · ปิด 19:00" data-en="Open now · Closes 19:00">เปิดอยู่ · ปิด 19:00</span>
+            </span>
+          </span>
+        </li>
+        <li>
+          <span class="visit__k mono" data-th="โทรศัพท์" data-en="Phone">โทรศัพท์</span>
+          <a class="visit__v visit__tel" href="tel:+66880190186">088 019 0186</a>
+        </li>
+      </ul>
+
+      <div class="visit__cta">
+        <a class="btn btn--cta" href="tel:+66880190186">
+          <span class="btn__dot" aria-hidden="true"></span>
+          <span data-th="โทรหาร้าน" data-en="Call the shop">โทรหาร้าน</span>
+        </a>
+        <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&amp;query=R833%2B8F+Salaya+Phutthamonthon+Nakhon+Pathom" target="_blank" rel="noopener">
+          <span data-th="เปิดใน Google Maps" data-en="Open in Google Maps">เปิดใน Google Maps</span>
+          <span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="visit__map reveal">
+      <div class="visit__map-frame">
+        <span class="hud-corner tl"></span><span class="hud-corner tr"></span>
+        <span class="hud-corner bl"></span><span class="hud-corner br"></span>
+        <iframe
+          title="แผนที่ Hobbysmith Salaya"
+          src="https://www.google.com/maps?q=R833%2B8F%20Salaya%20Phutthamonthon%20Nakhon%20Pathom%2073170&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <svg class="brand__mark" viewBox="0 0 120 120" width="44" height="44" aria-hidden="true">
+        <use href="assets/img/logo.svg#mark"></use>
+      </svg>
+      <p><strong>Hobbysmith SALAYA</strong> · Gundamsmith</p>
+      <p class="footer__muted" data-th="บ้านของกันพลาและฟิกเกอร์ในศาลายา" data-en="ศาลายา's home for Gunpla &amp; figures">บ้านของกันพลาและฟิกเกอร์ในศาลายา</p>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="mono" data-th="ติดต่อ" data-en="Contact">ติดต่อ</h4>
+      <a href="tel:+66880190186">088 019 0186</a>
+      <a href="https://hobby-smith.com" target="_blank" rel="noopener">hobby-smith.com</a>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="mono" data-th="ที่ตั้ง" data-en="Location">ที่ตั้ง</h4>
+      <p>54, Hobbysmith, Salaya,<br/>Phutthamonthon, Nakhon Pathom 73170</p>
+      <p class="mono">R833+8F</p>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="mono" data-th="เวลาทำการ" data-en="Hours">เวลาทำการ</h4>
+      <p data-th="เปิดทุกวัน 10:00 – 19:00" data-en="Open daily 10:00 – 19:00">เปิดทุกวัน 10:00 – 19:00</p>
+      <div class="footer__social" aria-label="โซเชียล">
+        <a href="https://hobby-smith.com" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 9h3l.5-3H14V4.5c0-1 .3-1.5 1.6-1.5H17V0.3C16.6.2 15.5 0 14.4 0 12 0 10.5 1.4 10.5 4.1V6H8v3h2.5v9H14z"/></svg></a>
+        <a href="https://hobby-smith.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1.2"/></svg></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=R833%2B8F+Salaya" target="_blank" rel="noopener" aria-label="Google Maps"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-3.9 0-7 3-7 6.8C5 14 12 22 12 22s7-8 7-13.2C19 5 15.9 2 12 2z"/><circle cx="12" cy="9" r="2.6"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap footer__bar">
+    <p class="mono">© <span id="year">2026</span> HOBBYSMITH SALAYA · GUNDAMSMITH</p>
+    <p class="mono footer__note" data-th="สร้างด้วยใจสำหรับชาวกันพลา" data-en="Built with care for Gunpla fans">สร้างด้วยใจสำหรับชาวกันพลา</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

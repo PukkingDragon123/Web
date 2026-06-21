@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Gunpla model kit on a sprue runner">
+  <defs>
+    <linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10203a"/><stop offset="1" stop-color="#070B16"/>
+    </linearGradient>
+    <radialGradient id="glowG" cx="78%" cy="22%" r="70%">
+      <stop offset="0" stop-color="#3DA5FF" stop-opacity=".35"/><stop offset="1" stop-color="#3DA5FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridG" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#3DA5FF" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgG)"/>
+  <rect width="800" height="600" fill="url(#gridG)"/>
+  <rect width="800" height="600" fill="url(#glowG)"/>
+
+  <!-- sprue runner frame -->
+  <g stroke="#3DA5FF" stroke-width="3" fill="#16243d" stroke-linejoin="round">
+    <rect x="150" y="150" width="500" height="26" rx="13"/>
+    <rect x="150" y="430" width="500" height="26" rx="13"/>
+    <rect x="150" y="150" width="26" height="306" rx="13"/>
+    <rect x="624" y="150" width="26" height="306" rx="13"/>
+    <rect x="150" y="292" width="500" height="22" rx="11"/>
+  </g>
+
+  <!-- gates (thin stubs) + parts -->
+  <g stroke="#22324E" stroke-width="4">
+    <line x1="300" y1="176" x2="300" y2="206"/>
+    <line x1="470" y1="176" x2="470" y2="200"/>
+    <line x1="250" y1="314" x2="250" y2="344"/>
+    <line x1="520" y1="314" x2="520" y2="344"/>
+  </g>
+
+  <!-- part: head -->
+  <g fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M276 206 h48 l10 18 -6 34 -28 16 -28 -16 -6 -34 z"/>
+  </g>
+  <path d="M286 232 h16 l-3 12 h-10 z" fill="#96E6FF"/>
+  <path d="M320 232 h-16 l3 12 h10 z" fill="#96E6FF"/>
+  <path d="M296 200 l-8 -10 6 14 z" fill="#3DA5FF"/>
+  <path d="M304 200 l8 -10 -6 14 z" fill="#3DA5FF"/>
+
+  <!-- part: torso block -->
+  <rect x="430" y="200" width="80" height="64" rx="6" fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5"/>
+  <rect x="458" y="214" width="24" height="14" rx="3" fill="#FF6A1A"/>
+
+  <!-- part: shield (lower left) -->
+  <path d="M214 344 h72 v66 l-36 22 -36 -22 z" fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M250 356 v52" stroke="#22324E" stroke-width="4"/>
+
+  <!-- part: rifle (lower right) -->
+  <g fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="470" y="344" width="120" height="22" rx="4"/>
+    <rect x="500" y="366" width="20" height="30" rx="3"/>
+    <rect x="556" y="338" width="40" height="14" rx="3"/>
+  </g>
+
+  <!-- runner labels -->
+  <g font-family="'Share Tech Mono',monospace" fill="#3DA5FF" opacity=".8">
+    <text x="166" y="142" font-size="22">RUNNER A</text>
+    <text x="296" y="198" font-size="13">A1</text>
+    <text x="438" y="196" font-size="13">A2</text>
+    <text x="214" y="338" font-size="13">A3</text>
+    <text x="470" y="336" font-size="13">A4</text>
+  </g>
+
+  <!-- grade chip -->
+  <g>
+    <rect x="150" y="486" width="150" height="34" rx="4" fill="#0E1728" stroke="#FF6A1A" stroke-width="1.5"/>
+    <text x="166" y="509" font-family="'Share Tech Mono',monospace" font-size="17" fill="#FF6A1A">HG · RG · MG</text>
+  </g>
+</svg>

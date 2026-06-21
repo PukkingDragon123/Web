@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="gsBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9fd4ff"/>
+      <stop offset="1" stop-color="#3DA5FF"/>
+    </linearGradient>
+  </defs>
+  <g id="mark">
+    <!-- hex shield -->
+    <path d="M60 5 L107 32 V88 L60 115 L13 88 V32 Z" fill="#0E1728" stroke="url(#gsBlue)" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- inner seam -->
+    <path d="M60 19 L95 39 V81 L60 101 L25 81 V39 Z" fill="none" stroke="#22324E" stroke-width="1.6"/>
+    <!-- V-fin antenna -->
+    <path d="M60 40 L40 24 L52 42 Z" fill="url(#gsBlue)"/>
+    <path d="M60 40 L80 24 L68 42 Z" fill="url(#gsBlue)"/>
+    <!-- center crest tip (orange) -->
+    <path d="M57 36 L63 36 L60 16 Z" fill="#FF6A1A"/>
+    <!-- visor recess -->
+    <path d="M44 50 L76 50 L72 62 L48 62 Z" fill="#05080f"/>
+    <!-- glowing eyes -->
+    <path d="M50 53 L59 53 L56.5 59.5 L50 59.5 Z" fill="#96E6FF"/>
+    <path d="M70 53 L61 53 L63.5 59.5 L70 59.5 Z" fill="#96E6FF"/>
+    <!-- mouth vents -->
+    <g fill="#3DA5FF" opacity="0.7">
+      <rect x="53" y="68" width="2.4" height="11"/>
+      <rect x="58.8" y="68" width="2.4" height="11"/>
+      <rect x="64.6" y="68" width="2.4" height="11"/>
+    </g>
+    <!-- chin -->
+    <path d="M52 82 L68 82 L60 92 Z" fill="#16243d" stroke="#22324E" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Articulated action figure in a dynamic pose on a display base">
+  <defs>
+    <linearGradient id="bgF" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10203a"/><stop offset="1" stop-color="#070B16"/>
+    </linearGradient>
+    <radialGradient id="glowF" cx="55%" cy="30%" r="65%">
+      <stop offset="0" stop-color="#3DA5FF" stop-opacity=".34"/><stop offset="1" stop-color="#3DA5FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridF" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#3DA5FF" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="blade" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgF)"/>
+  <rect width="800" height="600" fill="url(#gridF)"/>
+  <rect width="800" height="600" fill="url(#glowF)"/>
+
+  <!-- display base + support arm -->
+  <ellipse cx="392" cy="546" rx="135" ry="26" fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5"/>
+  <ellipse cx="392" cy="546" rx="90" ry="15" fill="#0E1728"/>
+  <path d="M392 540 C 470 480, 470 400, 408 338" fill="none" stroke="#22324E" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- limb rims (blue) -->
+  <g stroke="#3DA5FF" stroke-width="27" stroke-linecap="round" fill="none">
+    <polyline points="404,236 452,196 470,130"/>
+    <polyline points="344,240 300,286 332,330"/>
+    <polyline points="392,332 430,400 438,470"/>
+    <polyline points="360,334 322,404 300,472"/>
+  </g>
+  <!-- limb bodies (dark) -->
+  <g stroke="#16243d" stroke-width="20" stroke-linecap="round" fill="none">
+    <polyline points="404,236 452,196 470,130"/>
+    <polyline points="344,240 300,286 332,330"/>
+    <polyline points="392,332 430,400 438,470"/>
+    <polyline points="360,334 322,404 300,472"/>
+  </g>
+
+  <!-- feet -->
+  <path d="M420 466 h36 l6 16 -40 0 z" fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M280 468 h36 l4 16 -42 0 z" fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- torso + pelvis -->
+  <path d="M340 222 H404 L398 290 H346 Z" fill="#16243d" stroke="#3DA5FF" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="356" y="240" width="30" height="16" rx="3" fill="#FF6A1A"/>
+  <path d="M350 300 H406 L398 340 H360 Z" fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- articulation joints -->
+  <g fill="#FF6A1A">
+    <circle cx="404" cy="236" r="6.5"/><circle cx="452" cy="196" r="5.5"/>
+    <circle cx="344" cy="240" r="6.5"/><circle cx="300" cy="286" r="5.5"/>
+    <circle cx="392" cy="332" r="6.5"/><circle cx="430" cy="400" r="5.5"/>
+    <circle cx="360" cy="334" r="6.5"/><circle cx="322" cy="404" r="5.5"/>
+  </g>
+
+  <!-- head -->
+  <path d="M352 178 h40 l8 14 -5 28 -23 14 -23 -14 -5 -28 z" fill="#16243d" stroke="#3DA5FF" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M358 200 h13 l-2 10 h-9 z" fill="#96E6FF"/>
+  <path d="M388 200 h-13 l2 10 h9 z" fill="#96E6FF"/>
+  <path d="M366 174 l-9 -12 7 16 z" fill="#3DA5FF"/>
+  <path d="M378 174 l9 -12 -7 16 z" fill="#3DA5FF"/>
+
+  <!-- beam saber -->
+  <line x1="470" y1="130" x2="572" y2="28" stroke="#96E6FF" stroke-width="11" stroke-linecap="round" filter="url(#blade)"/>
+  <line x1="470" y1="130" x2="572" y2="28" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <rect x="456" y="124" width="26" height="16" rx="3" transform="rotate(-45 469 132)" fill="#FF6A1A"/>
+
+  <text x="150" y="540" font-family="'Share Tech Mono',monospace" font-size="17" fill="#3DA5FF" opacity=".8">ACTION · 1/144</text>
+</svg>

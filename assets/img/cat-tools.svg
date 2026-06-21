@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Model nippers, paint jars and a brush">
+  <defs>
+    <linearGradient id="bgT" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10203a"/><stop offset="1" stop-color="#070B16"/>
+    </linearGradient>
+    <radialGradient id="glowT" cx="30%" cy="28%" r="70%">
+      <stop offset="0" stop-color="#3DA5FF" stop-opacity=".32"/><stop offset="1" stop-color="#3DA5FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridT" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#3DA5FF" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgT)"/>
+  <rect width="800" height="600" fill="url(#gridT)"/>
+  <rect width="800" height="600" fill="url(#glowT)"/>
+
+  <!-- NIPPERS -->
+  <g transform="translate(250,300) rotate(-16)">
+    <!-- closed jaws (wedge) -->
+    <path d="M-15 0 L0 -165 L15 0 Z" fill="#16243d" stroke="#3DA5FF" stroke-width="3" stroke-linejoin="round"/>
+    <line x1="0" y1="-160" x2="0" y2="-6" stroke="#22324E" stroke-width="2.5"/>
+    <!-- handle rims -->
+    <g stroke="#3DA5FF" stroke-width="30" stroke-linecap="round">
+      <line x1="-7" y1="6" x2="-66" y2="158"/>
+      <line x1="7" y1="6" x2="66" y2="158"/>
+    </g>
+    <!-- handle bodies -->
+    <g stroke="#16243d" stroke-width="23" stroke-linecap="round">
+      <line x1="-7" y1="6" x2="-66" y2="158"/>
+      <line x1="7" y1="6" x2="66" y2="158"/>
+    </g>
+    <!-- orange grips -->
+    <g stroke="#FF6A1A" stroke-width="23" stroke-linecap="round">
+      <line x1="-49" y1="115" x2="-66" y2="158"/>
+      <line x1="49" y1="115" x2="66" y2="158"/>
+    </g>
+    <!-- pivot -->
+    <circle cx="0" cy="0" r="16" fill="#0c1626" stroke="#3DA5FF" stroke-width="3"/>
+    <circle cx="0" cy="0" r="5" fill="#96E6FF"/>
+  </g>
+
+  <!-- PAINT JAR 1 (orange) -->
+  <g>
+    <rect x="500" y="318" width="88" height="164" rx="10" fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5"/>
+    <path d="M507 404 H581 V466 a7 7 0 0 1 -7 7 H514 a7 7 0 0 1 -7 -7 Z" fill="#FF6A1A" opacity=".9"/>
+    <rect x="518" y="288" width="52" height="32" rx="4" fill="#FF6A1A"/>
+    <g stroke="#0E1728" stroke-width="2"><line x1="528" y1="290" x2="528" y2="318"/><line x1="544" y1="290" x2="544" y2="318"/><line x1="560" y1="290" x2="560" y2="318"/></g>
+    <rect x="500" y="352" width="88" height="28" fill="#0E1728"/>
+    <text x="544" y="372" text-anchor="middle" font-family="'Share Tech Mono',monospace" font-size="16" fill="#3DA5FF">C-04</text>
+  </g>
+
+  <!-- PAINT JAR 2 (blue) -->
+  <g>
+    <rect x="606" y="356" width="72" height="128" rx="9" fill="#0c1626" stroke="#3DA5FF" stroke-width="2.5"/>
+    <path d="M612 424 H672 V470 a6 6 0 0 1 -6 6 H618 a6 6 0 0 1 -6 -6 Z" fill="#3DA5FF" opacity=".85"/>
+    <rect x="620" y="330" width="44" height="28" rx="4" fill="#3DA5FF"/>
+    <rect x="606" y="386" width="72" height="24" fill="#0E1728"/>
+    <text x="642" y="404" text-anchor="middle" font-family="'Share Tech Mono',monospace" font-size="14" fill="#3DA5FF">C-12</text>
+  </g>
+
+  <!-- BRUSH -->
+  <g transform="rotate(-30 540 430)">
+    <rect x="430" y="420" width="190" height="20" rx="10" fill="#16243d" stroke="#3DA5FF" stroke-width="2.5"/>
+    <rect x="430" y="420" width="46" height="20" rx="10" fill="#FF6A1A"/>
+    <rect x="620" y="418" width="34" height="24" rx="3" fill="#aeb9c9"/>
+    <path d="M654 418 L702 426 L654 442 Z" fill="#0c1626" stroke="#3DA5FF" stroke-width="2"/>
+    <path d="M688 428 L702 426 L690 434 Z" fill="#96E6FF"/>
+  </g>
+
+  <text x="150" y="540" font-family="'Share Tech Mono',monospace" font-size="17" fill="#3DA5FF" opacity=".8">NIPPERS · PAINT · BRUSH</text>
+</svg>
